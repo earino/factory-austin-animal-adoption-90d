@@ -1,0 +1,662 @@
+{
+ "ok": true,
+ "dataset": "/output/extract",
+ "gate_version": "1.6.1",
+ "artifact": {
+  "train": {
+   "file": "public/train.csv",
+   "sha256": "0fbb065e777e70c30fa64e32fa6b35ec6c450132713eb6cec32811d0db16cbb3",
+   "bytes": 7072418
+  },
+  "eval": {
+   "file": "public/eval.csv",
+   "sha256": "f6a36556f5f00e302cc73c1cfaa4fd9ebef403c169a03495df7c35bd46706256",
+   "bytes": 3076250
+  },
+  "holdout": {
+   "file": "private/holdout.csv",
+   "sha256": "5c1ee76c5b61fd69dc3ab625d81816a992dc818682b19b07b2ad896422217493",
+   "bytes": 2791743
+  },
+  "meta.json": {
+   "file": "meta.json",
+   "sha256": "6e9cd30cb500bbd272791926cdb871b34e853bf4e7f88850826bd888c52a2774",
+   "bytes": 1586
+  },
+  "quality.json": {
+   "file": "quality.json",
+   "sha256": "9bca19099668868e09d4d685eb0477d75984a0373e31e4fba5a456725a474c43",
+   "bytes": 19456
+  },
+  "scanned_files": {
+   "meta.json": "6e9cd30cb500bbd272791926cdb871b34e853bf4e7f88850826bd888c52a2774",
+   "private/holdout.csv": "5c1ee76c5b61fd69dc3ab625d81816a992dc818682b19b07b2ad896422217493",
+   "public/eval.csv": "f6a36556f5f00e302cc73c1cfaa4fd9ebef403c169a03495df7c35bd46706256",
+   "public/train.csv": "0fbb065e777e70c30fa64e32fa6b35ec6c450132713eb6cec32811d0db16cbb3",
+   "quality.json": "9bca19099668868e09d4d685eb0477d75984a0373e31e4fba5a456725a474c43"
+  },
+  "artifact_version": {
+   "digest": "e795a320c3755af07232a00a48ec11a4bf338fc3aa0fb97ba880720690296cf1",
+   "components": [
+    "eval",
+    "holdout",
+    "meta.json",
+    "quality.json",
+    "train"
+   ]
+  }
+ },
+ "results": [
+  {
+   "check": "descriptor",
+   "ok": true,
+   "detail": "quality.json loaded for 'austin-animal-adoption-90d'",
+   "evidence": {}
+  },
+  {
+   "check": "battery.exact_recovery",
+   "ok": true,
+   "detail": "Any zero-error exact reconstruction of a scored row blocks qualification",
+   "evidence": {
+    "version": "1.0.0",
+    "ok": true,
+    "input_digest": "3b99a0ec58ec1094e661e79d4c12783fb5550e5ee095d1dbbdf228f1da815d82",
+    "code": {
+     "artifact_scrub.py": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+     "leakage_battery.py": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+     "recovery_recipes.py": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "freeze_sha256": "a3b7e7e2b264712dc18ecb8c3b887ba93da3cbe5219dd6af8a8b80fc77d9360e",
+    "all_results_sha256": "b4661b76d81d6b4d7d812b29db65b4343f797ee07354be645397cb832dfa7bab",
+    "detail_files": {
+     "results-0000.jsonl": {
+      "sha256": "5e920e6cb4a3352cc36f890db17f2bcdb880e655af01340dfaf8d9c39a7a8f5c",
+      "bytes": 127343
+     }
+    },
+    "exact": [],
+    "failures": [],
+    "flags": [],
+    "flag_count": 0,
+    "attempted": {
+     "statistical": 342,
+     "supervised": 364
+    },
+    "constant_or_uncovered": {
+     "statistical": 56,
+     "supervised": 158
+    },
+    "scope": {
+     "donors": [
+      "self",
+      "all"
+     ],
+     "exploratory_keys": 8,
+     "exploratory_operands": 8,
+     "max_columns": 128,
+     "scored_labels_read": false,
+     "tokens_per_column": 80,
+     "train_labels": "supervised controls only"
+    }
+   }
+  },
+  {
+   "check": "battery.recorded_in_quality",
+   "ok": true,
+   "detail": "Construction must record the computed battery receipt in quality.json; use --record-battery",
+   "evidence": {}
+  },
+  {
+   "check": "artifacts.no_shipped_answers",
+   "ok": true,
+   "detail": "Every generated artifact file is scanned for shipped answer scaffolds",
+   "evidence": {
+    "version": "1.0.1",
+    "ok": true,
+    "files": {
+     "meta.json": "6e9cd30cb500bbd272791926cdb871b34e853bf4e7f88850826bd888c52a2774",
+     "private/holdout.csv": "5c1ee76c5b61fd69dc3ab625d81816a992dc818682b19b07b2ad896422217493",
+     "public/eval.csv": "f6a36556f5f00e302cc73c1cfaa4fd9ebef403c169a03495df7c35bd46706256",
+     "public/train.csv": "0fbb065e777e70c30fa64e32fa6b35ec6c450132713eb6cec32811d0db16cbb3",
+     "quality.json": "9bca19099668868e09d4d685eb0477d75984a0373e31e4fba5a456725a474c43"
+    },
+    "tree_digest": "7bf7b6928085af638b329ec5b040e4a15ca71570f79e0196ec68b0a74f47fbc4",
+    "findings": [],
+    "finding_count": 0,
+    "truncated": false,
+    "scope": {
+     "identifier_count": 65283,
+     "scored_windows": [
+      [
+       "2019-01-01",
+       "2022-01-01"
+      ],
+      [
+       "2022-01-01",
+       "2025-02-05"
+      ]
+     ],
+     "split_files_excluded": 3,
+     "executes_code": false
+    }
+   }
+  },
+  {
+   "check": "contract.declared",
+   "ok": true,
+   "detail": "evaluation_contract required: intended use, access, vintage and evidence",
+   "evidence": {}
+  },
+  {
+   "check": "contract.scope",
+   "ok": true,
+   "detail": "use='retrospective_research'; access='isolated_rows'; eval is development, holdout is final",
+   "evidence": {}
+  },
+  {
+   "check": "contract.vintage_and_selection",
+   "ok": true,
+   "detail": "Vintage, selection and limitations must be explicit; declarations are not measurements",
+   "evidence": {}
+  },
+  {
+   "check": "contract.label_availability",
+   "ok": true,
+   "detail": "No full-row availability ledger: training-label timing UNVERIFIED; retrospective use only",
+   "evidence": {}
+  },
+  {
+   "check": "contract.every_input_has_availability_evidence",
+   "ok": true,
+   "detail": "Every solver-visible non-target column needs availability evidence; missing: []",
+   "evidence": {}
+  },
+  {
+   "check": "contract.cross_row_review",
+   "ok": true,
+   "detail": "Document applicable cross-row probes and every solver-visible auxiliary file",
+   "evidence": {}
+  },
+  {
+   "check": "leakage.declared_columns",
+   "ok": true,
+   "detail": "every shipped column is declared",
+   "evidence": {
+    "undeclared": []
+   }
+  },
+  {
+   "check": "leakage.answer_source_absent",
+   "ok": true,
+   "detail": "no answer source or post-hoc column is shipped",
+   "evidence": {
+    "shipped_forbidden": []
+   }
+  },
+  {
+   "check": "leakage.every_column_could_be_scored",
+   "ok": true,
+   "detail": "every column was scored for leakage",
+   "evidence": {
+    "unscorable": []
+   }
+  },
+  {
+   "check": "leakage.no_single_column_determines_the_target",
+   "ok": true,
+   "detail": "no shipped column separates the classes on its own",
+   "evidence": {
+    "offenders": [],
+    "high_cardinality": [
+     "animal_id@eval",
+     "animal_id@holdout",
+     "animal_id@train",
+     "intake_datetime@eval",
+     "intake_datetime@holdout",
+     "intake_datetime@train"
+    ],
+    "missing_splits": []
+   }
+  },
+  {
+   "check": "leakage.high_cardinality_declared",
+   "ok": true,
+   "detail": "high-cardinality columns are declared as identifiers or free fields",
+   "evidence": {
+    "undeclared": [],
+    "declared": [
+     "animal_id",
+     "intake_datetime"
+    ]
+   }
+  },
+  {
+   "check": "timing.prediction_time_declared",
+   "ok": true,
+   "detail": "prediction instant is declared",
+   "evidence": {}
+  },
+  {
+   "check": "timing.no_post_hoc_feature",
+   "ok": true,
+   "detail": "no feature is documented as post-hoc",
+   "evidence": {
+    "overlap": []
+   }
+  },
+  {
+   "check": "timing.label_source_is_not_a_feature",
+   "ok": true,
+   "detail": "the label source is not a feature",
+   "evidence": {
+    "source_features": []
+   }
+  },
+  {
+   "check": "timing.every_feature_documented",
+   "ok": true,
+   "detail": "features documented as available 'prediction_time'",
+   "evidence": {
+    "features_documented_at": "prediction_time"
+   }
+  },
+  {
+   "check": "timing.instant_declared",
+   "ok": true,
+   "detail": "prediction instant kind='administrative_record' citation=True",
+   "evidence": {
+    "prediction_instant": {
+     "citation": "Intake-time decision; the historical extract has no reporting-period publication schedule.",
+     "days_after_period_end": null,
+     "kind": "administrative_record",
+     "period": null
+    }
+   }
+  },
+  {
+   "check": "timing.publication_lag_measured",
+   "ok": true,
+   "detail": "0 of 0 observed period_end -> published dates are usable",
+   "evidence": {
+    "observations": [],
+    "measured_lag_days": null,
+    "source_kind": "administrative_record"
+   }
+  },
+  {
+   "check": "timing.event_feature_availability_unverified",
+   "ok": true,
+   "detail": "Administrative current-vintage retrospective research: event-time availability UNVERIFIED; no period lag invented",
+   "evidence": {
+    "features_lag_days": null,
+    "instant_lag_days": null,
+    "measured_lag_days": null
+   }
+  },
+  {
+   "check": "timing.instant_accounts_for_publication_lag",
+   "ok": true,
+   "detail": "instant kind is 'administrative_record' while features publish Noned after the period",
+   "evidence": {
+    "kind": "administrative_record",
+    "features_lag_days": null
+   }
+  },
+  {
+   "check": "timing.event_selection_declared",
+   "ok": true,
+   "detail": "Event selection rule declared for retrospective review; prediction-time eligibility is not established",
+   "evidence": {
+    "latest_period_used": "",
+    "fields": [
+     "animal_id",
+     "animal_type",
+     "intake_datetime"
+    ],
+    "rule": "Keep the earliest intake row per animal_id from the full intake extract, then retain Dog and Cat rows with intake_datetime in [2013-10-01, 2025-02-05); no outcome-based filtering is used."
+   }
+  },
+  {
+   "check": "units.measured_columns_declare_unit_and_frame",
+   "ok": true,
+   "detail": "2 measured column(s) declare unit and frame",
+   "evidence": {
+    "measurements": [
+     {
+      "column": "adopted_within_90d",
+      "frame": "Binary target: earliest outcome on or after intake_datetime is Adoption and occurs no later than 90 days after intake.",
+      "unit": "binary indicator"
+     },
+     {
+      "column": "age_months_at_intake",
+      "frame": "Parsed from free-text Age upon Intake at admission; missing remains blank.",
+      "unit": "months"
+     }
+    ]
+   }
+  },
+  {
+   "check": "units.validation_receipt",
+   "ok": true,
+   "detail": "No external threshold, so no unit-validation receipt is required",
+   "evidence": {}
+  },
+  {
+   "check": "splits.time_column_declared",
+   "ok": true,
+   "detail": "split overlap is checked against 'intake_datetime'",
+   "evidence": {}
+  },
+  {
+   "check": "splits.machine_readable_windows",
+   "ok": true,
+   "detail": "train/eval/holdout windows are declared with start/end",
+   "evidence": {
+    "split_windows": {
+     "eval": {
+      "end": "2022-01-01T00:00:00.000",
+      "start": "2019-01-01T00:00:00.000"
+     },
+     "holdout": {
+      "end": "2025-02-05T00:00:00.000",
+      "start": "2022-01-01T00:00:00.000"
+     },
+     "train": {
+      "end": "2019-01-01T00:00:00.000",
+      "start": "2013-10-01T00:00:00.000"
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.files_present",
+   "ok": true,
+   "detail": "all three split files exist",
+   "evidence": {
+    "missing": []
+   }
+  },
+  {
+   "check": "splits.non_empty",
+   "ok": true,
+   "detail": "every split has rows",
+   "evidence": {
+    "train": {
+     "rows": 78797,
+     "positives": 33047,
+     "negatives": 45750,
+     "positive_rate": 0.419394
+    },
+    "eval": {
+     "rows": 34201,
+     "positives": 16387,
+     "negatives": 17814,
+     "positive_rate": 0.479138
+    },
+    "holdout": {
+     "rows": 31082,
+     "positives": 17382,
+     "negatives": 13700,
+     "positive_rate": 0.55923
+    }
+   }
+  },
+  {
+   "check": "splits.eval_and_holdout_have_both_classes",
+   "ok": true,
+   "detail": "eval and holdout each contain positives and negatives",
+   "evidence": {
+    "train": {
+     "rows": 78797,
+     "positives": 33047,
+     "negatives": 45750,
+     "positive_rate": 0.419394
+    },
+    "eval": {
+     "rows": 34201,
+     "positives": 16387,
+     "negatives": 17814,
+     "positive_rate": 0.479138
+    },
+    "holdout": {
+     "rows": 31082,
+     "positives": 17382,
+     "negatives": 13700,
+     "positive_rate": 0.55923
+    }
+   }
+  },
+  {
+   "check": "splits.positive_events_declared",
+   "ok": true,
+   "detail": "eval and holdout declare positives and distinct events",
+   "evidence": {
+    "declared": {
+     "train": {
+      "positives": 33047,
+      "distinct_events": 1917
+     },
+     "eval": {
+      "positives": 16387,
+      "distinct_events": 1075
+     },
+     "holdout": {
+      "positives": 17382,
+      "distinct_events": 1109
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.positive_events_match_rows",
+   "ok": true,
+   "detail": "declared positive counts match the rows",
+   "evidence": {
+    "mismatched": []
+   }
+  },
+  {
+   "check": "splits.event_key_column_declared",
+   "ok": true,
+   "detail": "clustered events are counted by 'intake_datetime' (date part)",
+   "evidence": {}
+  },
+  {
+   "check": "splits.distinct_events_match_rows",
+   "ok": true,
+   "detail": "declared clustered event counts match the rows",
+   "evidence": {
+    "recomputed": {
+     "train": 1917,
+     "eval": 1075,
+     "holdout": 1109
+    },
+    "declared": {
+     "train": {
+      "positives": 33047,
+      "distinct_events": 1917
+     },
+     "eval": {
+      "positives": 16387,
+      "distinct_events": 1075
+     },
+     "holdout": {
+      "positives": 17382,
+      "distinct_events": 1109
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.enough_clustered_positives",
+   "ok": true,
+   "detail": "eval and holdout carry enough independent positive events to score",
+   "evidence": {
+    "thin": [],
+    "recomputed_events": {
+     "train": 1917,
+     "eval": 1075,
+     "holdout": 1109
+    },
+    "minimums": {
+     "positives": 30,
+     "distinct_events": 20
+    }
+   }
+  },
+  {
+   "check": "splits.rates_not_uniform",
+   "ok": true,
+   "detail": "positive rates are between 0 and 1",
+   "evidence": {
+    "rates": [
+     0.419394,
+     0.479138,
+     0.55923
+    ]
+   }
+  },
+  {
+   "check": "splits.actual_ranges_computed",
+   "ok": true,
+   "detail": "row timestamps found for every split",
+   "evidence": {
+    "ranges": {
+     "train": {
+      "min": "2013-10-01T07:51:00",
+      "max": "2018-12-31T20:46:00"
+     },
+     "eval": {
+      "min": "2019-01-01T11:10:00",
+      "max": "2021-12-31T16:53:00"
+     },
+     "holdout": {
+      "min": "2022-01-01T12:10:00",
+      "max": "2025-02-04T23:41:00"
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.actual_ranges_disjoint",
+   "ok": true,
+   "detail": "the rows of the three splits occupy disjoint periods",
+   "evidence": {
+    "ranges": {
+     "train": {
+      "min": "2013-10-01T07:51:00",
+      "max": "2018-12-31T20:46:00"
+     },
+     "eval": {
+      "min": "2019-01-01T11:10:00",
+      "max": "2021-12-31T16:53:00"
+     },
+     "holdout": {
+      "min": "2022-01-01T12:10:00",
+      "max": "2025-02-04T23:41:00"
+     }
+    },
+    "overlaps": []
+   }
+  },
+  {
+   "check": "splits.rows_within_declared_windows",
+   "ok": true,
+   "detail": "every row falls inside its split's declared window",
+   "evidence": {
+    "windows": {
+     "eval": {
+      "end": "2022-01-01T00:00:00.000",
+      "start": "2019-01-01T00:00:00.000"
+     },
+     "holdout": {
+      "end": "2025-02-05T00:00:00.000",
+      "start": "2022-01-01T00:00:00.000"
+     },
+     "train": {
+      "end": "2019-01-01T00:00:00.000",
+      "start": "2013-10-01T00:00:00.000"
+     }
+    },
+    "ranges": {
+     "train": {
+      "min": "2013-10-01T07:51:00",
+      "max": "2018-12-31T20:46:00"
+     },
+     "eval": {
+      "min": "2019-01-01T11:10:00",
+      "max": "2021-12-31T16:53:00"
+     },
+     "holdout": {
+      "min": "2022-01-01T12:10:00",
+      "max": "2025-02-04T23:41:00"
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.no_cross_split_entities",
+   "ok": true,
+   "detail": "no animal_id appears in more than one split",
+   "evidence": {
+    "shared_sample": [],
+    "shared_count": 0
+   }
+  },
+  {
+   "check": "splits.duplicate_entities_within_splits",
+   "ok": true,
+   "detail": "0 repeated-identifier rows within splits, at most the declared 0",
+   "evidence": {
+    "duplicate_rows": {},
+    "declared": 0
+   }
+  },
+  {
+   "check": "runner.layout",
+   "ok": true,
+   "detail": "holdout is private and train/eval are public",
+   "evidence": {}
+  },
+  {
+   "check": "runner.meta_json_keys",
+   "ok": true,
+   "detail": "meta.json carries the keys the runner reads",
+   "evidence": {
+    "keys": [
+     "columns",
+     "description",
+     "id_columns",
+     "name",
+     "positive_label",
+     "positive_rate",
+     "rows",
+     "split",
+     "split_description",
+     "target"
+    ]
+   }
+  },
+  {
+   "check": "runner.meta_matches_files",
+   "ok": true,
+   "detail": "meta.json agrees with the split files",
+   "evidence": {
+    "problems": []
+   }
+  },
+  {
+   "check": "runner.meta_counts_match_files",
+   "ok": true,
+   "detail": "meta rows and rates match the files",
+   "evidence": {}
+  },
+  {
+   "check": "runner.id_columns_are_not_features",
+   "ok": true,
+   "detail": "declared identifiers are not also listed as features",
+   "evidence": {}
+  }
+ ],
+ "failed_checks": []
+}

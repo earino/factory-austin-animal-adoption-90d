@@ -1,0 +1,370 @@
+{
+  "checks": [
+    {
+      "check": "intake table exposes every required field name",
+      "observed": [
+        "age_upon_intake",
+        "animal_id",
+        "animal_type",
+        "breed",
+        "color",
+        "intake_condition",
+        "intake_datetime",
+        "intake_type",
+        "name",
+        "sex_upon_intake"
+      ],
+      "expected": [
+        "age_upon_intake",
+        "animal_id",
+        "animal_type",
+        "breed",
+        "color",
+        "intake_condition",
+        "intake_datetime",
+        "intake_type",
+        "name",
+        "sex_upon_intake"
+      ],
+      "passed": true
+    },
+    {
+      "check": "outcome table exposes every required field name",
+      "observed": [
+        "animal_id",
+        "outcome_datetime",
+        "outcome_type"
+      ],
+      "expected": [
+        "animal_id",
+        "outcome_datetime",
+        "outcome_type"
+      ],
+      "passed": true
+    },
+    {
+      "check": "intake export contains rows",
+      "observed": 173812,
+      "expected": "a positive row count from the published intake export",
+      "passed": true
+    },
+    {
+      "check": "outcome export contains rows",
+      "observed": 173775,
+      "expected": "a positive row count from the published outcome export",
+      "passed": true
+    },
+    {
+      "check": "intake animal identifier is nonempty on every row",
+      "observed": 0,
+      "expected": "zero rows with an empty animal identifier",
+      "passed": true
+    },
+    {
+      "check": "undated intake rows are withheld instead of being placed in a window",
+      "observed": {
+        "unparsed_intake_rows": 0,
+        "undated_intake_animals": 0,
+        "animals_withheld_for_undated_intake": 0,
+        "shipped_animals_with_undated_intake": 0,
+        "shipped_rows_without_intake_datetime": 0
+      },
+      "expected": "no shipped row lacks a parsed intake datetime and no shipped animal retains an undated intake row; undated animals are counted and withheld",
+      "passed": true
+    },
+    {
+      "check": "undated outcome rows are withheld instead of guessing a label",
+      "observed": {
+        "unparsed_outcome_rows_in_typed_records": 0,
+        "unparsed_outcome_rows_in_raw_export": 0,
+        "undated_outcome_animals": 0,
+        "animals_withheld_for_undated_outcome": 0,
+        "shipped_animals_with_undated_outcome": 0,
+        "shipped_rows_without_first_outcome": 7177
+      },
+      "expected": "animals whose disposition-bearing outcome rows cannot be dated are counted and withheld before labeling; no shipped animal retains an undated outcome row",
+      "passed": true
+    },
+    {
+      "check": "outcome records with an empty Outcome Type field carry no disposition and never supply a label",
+      "observed": {
+        "untyped_outcome_rows": 46,
+        "shipped_animals_with_untyped_outcome_inside_window": 27,
+        "shipped_animals_whose_earliest_window_record_is_untyped": 25,
+        "shipped_rows_labeled_from_untyped_record": 0
+      },
+      "expected": "untyped outcome records are counted, excluded from disposition assignment, and supply neither a positive nor a negative disposition",
+      "passed": true
+    },
+    {
+      "check": "included animals join at least one outcome inside their 90-day window",
+      "observed": {
+        "animals_with_in_window_outcome": 136903,
+        "included_animals": 144080,
+        "join_rate": 0.9502
+      },
+      "expected": "a positive joined count and a join rate above the integrity floor of 0.10",
+      "passed": true
+    },
+    {
+      "check": "earliest in-window outcome type is an evidenced disposition for every labeled row",
+      "observed": {
+        "unknown_rows": 0,
+        "earliest_type_counts": {
+          "adoption": 66816,
+          "transfer": 43070,
+          "return to owner": 20361,
+          "euthanasia": 4150,
+          "died": 1280,
+          "rto-adopt": 915,
+          "disposal": 240,
+          "missing": 60,
+          "relocate": 7,
+          "stolen": 3,
+          "lost": 1
+        }
+      },
+      "expected": "every earliest in-window value is Adoption or one of the recorded non-adoption dispositions",
+      "passed": true
+    },
+    {
+      "check": "recorded disposition codes used by the label rule are enumerated in the outcome export",
+      "observed": {
+        "adoption": 84598,
+        "transfer": 48689,
+        "return to owner": 25691,
+        "euthanasia": 10833,
+        "died": 1672,
+        "disposal": 877,
+        "rto-adopt": 1241,
+        "relocate": 29,
+        "missing": 92,
+        "lost": 2,
+        "stolen": 5
+      },
+      "expected": "Outcome Type is a single publisher field; Adoption is the only positive value and Transfer, Return to Owner, Euthanasia, Died, Disposal, Rto-Adopt, Relocate, Missing, Lost and Stolen are recorded non-adoption dispositions that may have zero rows in a given vintage",
+      "passed": true
+    },
+    {
+      "check": "target column holds only binary values",
+      "observed": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "check": "target contains positive adoption events",
+      "observed": 66816,
+      "expected": "a positive count of adoptions inside the 90-day horizon",
+      "passed": true
+    },
+    {
+      "check": "animal identifier is unique across the shipped population",
+      "observed": 0,
+      "expected": "zero duplicated animal identifiers",
+      "passed": true
+    },
+    {
+      "check": "every shipped row has a complete 90-day observation window",
+      "observed": {
+        "latest_window_end": "2025-05-05 23:41:00",
+        "rows_with_incomplete_window": 0
+      },
+      "expected": "window end strictly before the boundary 2025-05-06T00:00:00",
+      "passed": true
+    },
+    {
+      "check": "first intakes of species other than Dog and Cat are counted and excluded",
+      "observed": 9837,
+      "expected": "exclusion count recorded; shipped animal_type values are Dog or Cat",
+      "passed": true
+    },
+    {
+      "check": "first intakes outside the frozen observation window are counted and excluded",
+      "observed": {
+        "first_intakes_at_or_after_window_end": 2370,
+        "first_intakes_outside_window_total": 2370
+      },
+      "expected": "exclusion counts recorded; shipped intake times lie inside the frozen window",
+      "passed": true
+    },
+    {
+      "check": "unrecognized intake_type values are grouped as Other rather than dropped",
+      "observed": 0,
+      "expected": "a recorded count; every shipped row carries a nonempty intake_type",
+      "passed": true
+    },
+    {
+      "check": "unrecognized intake_condition values are grouped as Other rather than dropped",
+      "observed": 1903,
+      "expected": "a recorded count; every shipped row carries a nonempty intake_condition",
+      "passed": true
+    },
+    {
+      "check": "shipped categorical features contain no blank cells",
+      "observed": 0,
+      "expected": "zero blank cells across the declared categorical features",
+      "passed": true
+    },
+    {
+      "check": "published outcome category Adoption appears in the outcome export",
+      "observed": 84598,
+      "expected": "a positive count, since Adoption is the largest recorded outcome category",
+      "passed": true
+    },
+    {
+      "check": "published intake channel Stray appears in the intake export",
+      "observed": 119160,
+      "expected": "a positive count, since Stray is the largest recorded intake channel",
+      "passed": true
+    },
+    {
+      "check": "the 90-day label horizon equals 7776000 seconds",
+      "observed": 7776000,
+      "expected": 7776000,
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "age parsing converts one year to twelve months",
+      "observed": 12.0,
+      "expected": 12.0,
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "blank or unparseable age stays missing instead of becoming zero",
+      "observed": {
+        "blank_age_rows": 0,
+        "blank_age_rows_left_missing": true
+      },
+      "expected": "every blank age remains blank in the shipped column",
+      "passed": true
+    },
+    {
+      "check": "train split stays inside its half-open window",
+      "observed": {
+        "min_intake_datetime": "2013-10-01T07:51:00",
+        "max_intake_datetime": "2018-12-31T20:46:00",
+        "rows": 78797
+      },
+      "expected": "from 2013-10-01T00:00:00 up to but excluding 2019-01-01T00:00:00",
+      "passed": true
+    },
+    {
+      "check": "eval split stays inside its half-open window",
+      "observed": {
+        "min_intake_datetime": "2019-01-01T11:10:00",
+        "max_intake_datetime": "2021-12-31T16:53:00",
+        "rows": 34201
+      },
+      "expected": "from 2019-01-01T00:00:00 up to but excluding 2022-01-01T00:00:00",
+      "passed": true
+    },
+    {
+      "check": "holdout split stays inside its half-open window",
+      "observed": {
+        "min_intake_datetime": "2022-01-01T12:10:00",
+        "max_intake_datetime": "2025-02-04T23:41:00",
+        "rows": 31082
+      },
+      "expected": "from 2022-01-01T00:00:00 up to but excluding 2025-02-05T00:00:00",
+      "passed": true
+    },
+    {
+      "check": "all three output files share the identical declared column list",
+      "observed": {
+        "train": [
+          "animal_id",
+          "intake_datetime",
+          "animal_type",
+          "sex_upon_intake",
+          "age_months_at_intake",
+          "breed_group",
+          "color_group",
+          "intake_type",
+          "intake_condition",
+          "has_name",
+          "intake_month",
+          "intake_day_of_week",
+          "intake_hour",
+          "adopted_within_90d"
+        ],
+        "eval": [
+          "animal_id",
+          "intake_datetime",
+          "animal_type",
+          "sex_upon_intake",
+          "age_months_at_intake",
+          "breed_group",
+          "color_group",
+          "intake_type",
+          "intake_condition",
+          "has_name",
+          "intake_month",
+          "intake_day_of_week",
+          "intake_hour",
+          "adopted_within_90d"
+        ],
+        "holdout": [
+          "animal_id",
+          "intake_datetime",
+          "animal_type",
+          "sex_upon_intake",
+          "age_months_at_intake",
+          "breed_group",
+          "color_group",
+          "intake_type",
+          "intake_condition",
+          "has_name",
+          "intake_month",
+          "intake_day_of_week",
+          "intake_hour",
+          "adopted_within_90d"
+        ]
+      },
+      "expected": [
+        "animal_id",
+        "intake_datetime",
+        "animal_type",
+        "sex_upon_intake",
+        "age_months_at_intake",
+        "breed_group",
+        "color_group",
+        "intake_type",
+        "intake_condition",
+        "has_name",
+        "intake_month",
+        "intake_day_of_week",
+        "intake_hour",
+        "adopted_within_90d"
+      ],
+      "passed": true
+    },
+    {
+      "check": "target header exactly equals the declared target name",
+      "observed": {
+        "train": "adopted_within_90d",
+        "eval": "adopted_within_90d",
+        "holdout": "adopted_within_90d"
+      },
+      "expected": "adopted_within_90d",
+      "passed": true
+    },
+    {
+      "check": "all three splits are nonempty",
+      "observed": {
+        "train": 78797,
+        "eval": 34201,
+        "holdout": 31082
+      },
+      "expected": "a positive row count in train, eval and holdout",
+      "passed": true
+    }
+  ]
+}

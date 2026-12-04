@@ -1,0 +1,50 @@
+{
+  "name": "austin-animal-adoption-90d",
+  "description": "At intake, will this dog or cat be adopted within 90 days rather than leave by transfer, return to owner, euthanasia, death, or another outcome?",
+  "target": "adopted_within_90d",
+  "positive_label": 1,
+  "id_columns": [
+    "animal_id"
+  ],
+  "columns": [
+    "animal_id",
+    "intake_datetime",
+    "animal_type",
+    "sex_upon_intake",
+    "age_months_at_intake",
+    "breed_group",
+    "color_group",
+    "intake_type",
+    "intake_condition",
+    "has_name",
+    "intake_month",
+    "intake_day_of_week",
+    "intake_hour",
+    "adopted_within_90d"
+  ],
+  "rows": {
+    "train": 78797,
+    "eval": 34201,
+    "holdout": 31082
+  },
+  "positive_rate": {
+    "train": 0.41939413937078823,
+    "eval": 0.47913803689950585,
+    "holdout": 0.5592304227527186
+  },
+  "split": {
+    "eval": {
+      "end": "2022-01-01T00:00:00.000",
+      "start": "2019-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": "2025-02-05T00:00:00.000",
+      "start": "2022-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2019-01-01T00:00:00.000",
+      "start": "2013-10-01T00:00:00.000"
+    }
+  },
+  "split_description": "Fixed chronological boundaries by intake datetime: train 2013-10-01 through 2018-12-31; eval 2019-01-01 through 2021-12-31; holdout 2022-01-01 through 2025-02-04. No additional embargo is applied: rows are independent animals, features are intake-time only, the label window is bounded at 90 days, and the final 90 days before the 2025-05-05 cutoff are excluded so every eligible row has an observed window."
+}

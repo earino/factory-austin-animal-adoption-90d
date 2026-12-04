@@ -1,0 +1,30 @@
+{
+  "publisher-terms.snapshot": {
+    "url": "https://data.austintexas.gov/stories/s/ranj-cccq",
+    "bytes": 315475,
+    "sha256": "fb9d265a486d7a821405de54a353034b55ed50b6af7b03b304d0f215b74d3bcb",
+    "retrieved_at_unix": 1796360903.8077335,
+    "transport_attempts": 1
+  },
+  "publisher-documentation.snapshot": {
+    "url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+    "bytes": 568202,
+    "sha256": "424ad2c4301edfd17090ac45d2869be436934bc9700d411e1290fd07f25a9c9d",
+    "retrieved_at_unix": 1796360906.9229755,
+    "transport_attempts": 1
+  },
+  "austin_animal_intakes.csv": {
+    "url": "https://data.austintexas.gov/api/views/wter-evkm/rows.csv?accessType=DOWNLOAD",
+    "bytes": 26000261,
+    "sha256": "3473ac90f82fa2c159d49c8803f7e94286afc9388db21b939378c48238a4cabb",
+    "retrieved_at_unix": 1796360916.9209867,
+    "transport_attempts": 1
+  },
+  "austin_animal_outcomes.csv": {
+    "url": "https://data.austintexas.gov/api/views/9t4d-g238/rows.csv?accessType=DOWNLOAD",
+    "bytes": 21338783,
+    "sha256": "54c34ab839ae1b2e5564293040930deb69f9ce098c2c903bc6a5b999f818499d",
+    "retrieved_at_unix": 1796360926.1128113,
+    "transport_attempts": 1
+  }
+}

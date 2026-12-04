@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "terms_url": "https://data.austintexas.gov/stories/s/ranj-cccq",
+  "terms_sha256": "fb9d265a486d7a821405de54a353034b55ed50b6af7b03b304d0f215b74d3bcb",
+  "documentation_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+  "documentation_sha256": "424ad2c4301edfd17090ac45d2869be436934bc9700d411e1290fd07f25a9c9d",
+  "quoted_excerpt": "Data and content created by City of Austin government employees within the scope of their employment are not subject to copyright protection.",
+  "excerpt_found": true,
+  "excerpt_match": "contiguous",
+  "scope": "Captured publisher bytes and quote presence; semantic applicability reviewed separately"
+}

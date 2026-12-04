@@ -1,0 +1,388 @@
+{
+  "schema": "factory-1",
+  "dataset": "austin-animal-adoption-90d",
+  "version": "v-eb8c4a5d01416b7a",
+  "artifact_version": "e795a320c3755af07232a00a48ec11a4bf338fc3aa0fb97ba880720690296cf1",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "sha256": "2e697d7b581cac167357cf2d111d31c976699d0e3a90eddf6b23fa17a19d085e",
+      "bytes": 745,
+      "asset_name": "LICENSE-EVIDENCE.json"
+    },
+    "LICENSE.md": {
+      "sha256": "867dd13b0c34e68157913d18a23496302c108247ad4ecc0b63b10b726602b829",
+      "bytes": 1018,
+      "asset_name": "LICENSE.md"
+    },
+    "README.md": {
+      "sha256": "7155e9937173508184b6cee3bd8a1264357223ebe9b1fe4c0f25a321aa2aa3eb",
+      "bytes": 4134,
+      "asset_name": "README.md"
+    },
+    "SOURCES.json": {
+      "sha256": "8d6f817ab0a7c2f84f75124f4364af65e46ea7c846376ce6327ecafa00979b5a",
+      "bytes": 1261,
+      "asset_name": "SOURCES.json"
+    },
+    "evaluation.json": {
+      "sha256": "16c3a164801e4f57e24b595657f3ae73dbd03b31ff2d8a065eeee8d89b721e1c",
+      "bytes": 2289,
+      "asset_name": "evaluation.json"
+    },
+    "extract/meta.json": {
+      "sha256": "6e9cd30cb500bbd272791926cdb871b34e853bf4e7f88850826bd888c52a2774",
+      "bytes": 1586,
+      "asset_name": "extract__meta.json"
+    },
+    "extract/private/holdout.csv": {
+      "sha256": "5c1ee76c5b61fd69dc3ab625d81816a992dc818682b19b07b2ad896422217493",
+      "bytes": 2791743,
+      "asset_name": "extract__private__holdout.csv"
+    },
+    "extract/public/eval.csv": {
+      "sha256": "f6a36556f5f00e302cc73c1cfaa4fd9ebef403c169a03495df7c35bd46706256",
+      "bytes": 3076250,
+      "asset_name": "extract__public__eval.csv"
+    },
+    "extract/public/train.csv": {
+      "sha256": "0fbb065e777e70c30fa64e32fa6b35ec6c450132713eb6cec32811d0db16cbb3",
+      "bytes": 7072418,
+      "asset_name": "extract__public__train.csv"
+    },
+    "extract/quality.json": {
+      "sha256": "9bca19099668868e09d4d685eb0477d75984a0373e31e4fba5a456725a474c43",
+      "bytes": 19456,
+      "asset_name": "extract__quality.json"
+    },
+    "get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "get_dataset.py"
+    },
+    "qualification.json": {
+      "sha256": "a0dbf8f2709927ec17b992a614efd9c308dc00170b78c6000b071e5b8bee02d8",
+      "bytes": 16753,
+      "asset_name": "qualification.json"
+    },
+    "reproduction/LICENSE-CC0-1.0.txt": {
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048,
+      "asset_name": "reproduction__LICENSE-CC0-1.0.txt"
+    },
+    "reproduction/LICENSE-MIT.txt": {
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c",
+      "bytes": 1124,
+      "asset_name": "reproduction__LICENSE-MIT.txt"
+    },
+    "reproduction/artifact_scrub.py": {
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "bytes": 11369,
+      "asset_name": "reproduction__artifact_scrub.py"
+    },
+    "reproduction/build.py": {
+      "sha256": "a3c5df020c2a8042f19be3cfdb2dbd018e868354a39d02a7365cc5984c04bfa0",
+      "bytes": 35250,
+      "asset_name": "reproduction__build.py"
+    },
+    "reproduction/construction.json": {
+      "sha256": "3c810ecd2d331789f2cd1686cb9a1e4f452ea90b77ff3a6e5980dd0063748be7",
+      "bytes": 21456,
+      "asset_name": "reproduction__construction.json"
+    },
+    "reproduction/dataset_package.py": {
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327",
+      "bytes": 7927,
+      "asset_name": "reproduction__dataset_package.py"
+    },
+    "reproduction/dataset_run.py": {
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57",
+      "bytes": 12381,
+      "asset_name": "reproduction__dataset_run.py"
+    },
+    "reproduction/get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "reproduction__get_dataset.py"
+    },
+    "reproduction/leakage_battery.py": {
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "bytes": 17379,
+      "asset_name": "reproduction__leakage_battery.py"
+    },
+    "reproduction/provenance.json": {
+      "sha256": "01c9162b6b79586b64c15d6385b33f92573c53544348e4c367184effdb0fffb0",
+      "bytes": 573,
+      "asset_name": "reproduction__provenance.json"
+    },
+    "reproduction/qualify_dataset.py": {
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b",
+      "bytes": 66067,
+      "asset_name": "reproduction__qualify_dataset.py"
+    },
+    "reproduction/recovery_recipes.py": {
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e",
+      "bytes": 17609,
+      "asset_name": "reproduction__recovery_recipes.py"
+    },
+    "reproduction/requirements.txt": {
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0",
+      "bytes": 160,
+      "asset_name": "reproduction__requirements.txt"
+    },
+    "reproduction/source.json": {
+      "sha256": "727914b3d71b8db6c701ca5a6f250e5597a580bff9a2b437a9ef84c49a363ea1",
+      "bytes": 13407,
+      "asset_name": "reproduction__source.json"
+    },
+    "reproduction/source_io.py": {
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3",
+      "bytes": 5607,
+      "asset_name": "reproduction__source_io.py"
+    },
+    "reproduction/train.py": {
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8",
+      "bytes": 2500,
+      "asset_name": "reproduction__train.py"
+    },
+    "reproduction/validate.py": {
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b",
+      "bytes": 1277,
+      "asset_name": "reproduction__validate.py"
+    },
+    "reproduction/validate.sh": {
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d",
+      "bytes": 482,
+      "asset_name": "reproduction__validate.sh"
+    },
+    "source-checks.json": {
+      "sha256": "c52882b0920c9726d14f7b4ce5ded1c6ad00809b918f0ed45e42477561f0fb7f",
+      "bytes": 11522,
+      "asset_name": "source-checks.json"
+    },
+    "source-snapshot.tar.gz": {
+      "sha256": "9ba5d0c5b2d24457de71460b51df6be3791b602fb8ef039e30eb8a29962c461c",
+      "bytes": 7756536,
+      "asset_name": "source-snapshot.tar.gz"
+    },
+    "verify_dataset.py": {
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834",
+      "bytes": 1276,
+      "asset_name": "verify_dataset.py"
+    }
+  },
+  "source": {
+    "attribution": "None required; requested credit: Data retrieved from Data.AustinTexas.gov (https://data.austintexas.gov)",
+    "citation": "Data retrieved from Data.AustinTexas.gov (https://data.austintexas.gov)",
+    "documentation_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+    "license": "Public Domain (City of Austin Open Data Portal)",
+    "publisher": "City of Austin, Texas - Austin Animal Services (data.austintexas.gov)",
+    "redistribution": true,
+    "terms_excerpt": "Data and content created by City of Austin government employees within the scope of their employment are not subject to copyright protection.",
+    "terms_url": "https://data.austintexas.gov/stories/s/ranj-cccq",
+    "urls": [
+      "https://data.austintexas.gov/api/views/wter-evkm/rows.csv?accessType=DOWNLOAD",
+      "https://data.austintexas.gov/api/views/9t4d-g238/rows.csv?accessType=DOWNLOAD"
+    ]
+  },
+  "task": {
+    "decision_user": "Austin Animal Center intake and placement staff choosing adoption-kennel, foster, or rescue-transfer priority.",
+    "features": [
+      {
+        "availability": "Recorded on the intake row in the current historical extract; historical operational availability is assumed.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Species recorded at intake; the shipped population is restricted to Dog and Cat.",
+        "name": "animal_type"
+      },
+      {
+        "availability": "Recorded on the intake row in the current historical extract; historical operational availability is assumed.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Normalized sex and sterilization status at intake: Male, Female, Neutered Male, Spayed Female, or Unknown.",
+        "name": "sex_upon_intake"
+      },
+      {
+        "availability": "Derived from free-text Age upon Intake in the current historical extract; historical operational availability is assumed. Missing or unparseable ages remain blank.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Age at intake parsed from free-text age_upon_intake into months; missing or unparseable values remain blank and are never zero.",
+        "name": "age_months_at_intake"
+      },
+      {
+        "availability": "Derived from free-text Breed in the current historical extract; historical operational availability is assumed. Grouping is analyst-defined.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Breed text at intake grouped by analyst-defined common breed families plus Other and Unknown.",
+        "name": "breed_group"
+      },
+      {
+        "availability": "Derived from free-text Color in the current historical extract; historical operational availability is assumed. Grouping is analyst-defined.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Color text at intake grouped by analyst-defined common colors plus Other and Unknown.",
+        "name": "color_group"
+      },
+      {
+        "availability": "Recorded on the intake row in the current historical extract; historical operational availability is assumed. Unrecognized values are grouped as Other.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "How the animal arrived, normalized to recorded intake categories; unrecognized values are grouped as Other.",
+        "name": "intake_type"
+      },
+      {
+        "availability": "Recorded on the intake row in the current historical extract; historical operational availability is assumed. Unrecognized values are grouped as Other.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Health and condition code at intake, normalized to recorded categories; unrecognized values are grouped as Other.",
+        "name": "intake_condition"
+      },
+      {
+        "availability": "Derived from whether Name is populated in the current historical extract; historical operational availability is assumed.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Whether Name is populated at intake; blank, Unknown, None, and nan count as no name.",
+        "name": "has_name"
+      },
+      {
+        "availability": "Derived from the intake DateTime in the current historical extract; historical operational availability is assumed.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Calendar month of intake, capturing seasonal adoption demand.",
+        "name": "intake_month"
+      },
+      {
+        "availability": "Derived from the intake DateTime in the current historical extract; historical operational availability is assumed.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Day of week of intake, encoded 0=Monday through 6=Sunday.",
+        "name": "intake_day_of_week"
+      },
+      {
+        "availability": "Derived from the intake DateTime in the current historical extract; historical operational availability is assumed.",
+        "evidence_url": "https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "meaning": "Hour of day of intake, 0 through 23.",
+        "name": "intake_hour"
+      }
+    ],
+    "outcome_horizon": "90 days after intake; the extract ends 2025-05-05 and eligible intakes end 2025-02-04, so every eligible row has a complete 90-day window.",
+    "population": "Every first intake of a Dog or Cat at the Austin Animal Center with intake datetime from 2013-10-01 through 2025-02-04. Eligibility uses only intake-time information; rows with no outcome record by the 2025-05-05 cutoff remain eligible and are labeled negative for adoption within 90 days because the full window elapsed.",
+    "prediction_time": "At the intake timestamp, after the animal is registered and its intake attributes are recorded, before any placement or outcome decision.",
+    "question": "At intake, will this dog or cat be adopted within 90 days rather than leave by transfer, return to owner, euthanasia, death, or another outcome?",
+    "simple_references": "Majority-class rate; animal-type plus intake-month base rates; a sex/age/name-only rule. Persistence is not applicable because each row is a new animal rather than a repeated panel unit.",
+    "split_policy": "Fixed chronological boundaries by intake datetime: train 2013-10-01 through 2018-12-31; eval 2019-01-01 through 2021-12-31; holdout 2022-01-01 through 2025-02-04. No additional embargo is applied: rows are independent animals, features are intake-time only, the label window is bounded at 90 days, and the final 90 days before the 2025-05-05 cutoff are excluded so every eligible row has an observed window.",
+    "target": "Positive if the earliest outcome record with outcome datetime on or after the intake datetime has outcome_type = 'Adoption' and occurs no later than intake datetime + 90 days; negative otherwise, including first outcome Transfer, Return to Owner, Euthanasia, Died, Disposal, Rto-Adopt, Relocate, or no outcome within 90 days.",
+    "usefulness": "Placement is a forward operational decision: at intake the shelter must choose adoption kennels, foster care, rescue transfer, or euthanasia. The 90-day adoption outcome is not an intake field and is only partially explained by species, age, sex, condition, intake channel, breed, color, and season. A model can flag animals with low adoption probability for earlier foster or rescue outreach rather than copying a recorded attribute."
+  },
+  "rows": {
+    "train": 78797,
+    "eval": 34201,
+    "holdout": 31082
+  },
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only public/train.csv, public/eval.csv, and private/holdout.csv are written; no auxiliary evaluation files or label scaffolds.",
+      "probes": [],
+      "rationale": "Rows are independent first-intake animals. The split is chronological by intake_datetime and no holdout rows are used to choose target, features, or thresholds."
+    },
+    "feature_evidence": {
+      "age_months_at_intake": {
+        "availability": "Derived from free-text Age upon Intake in the current historical extract; historical operational availability is assumed. Missing or unparseable ages remain blank.",
+        "source": "Austin Animal Center Intakes dataset, field Age upon Intake, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "animal_id": {
+        "availability": "Present as the intake primary key in the current historical extract; historical operational availability is assumed.",
+        "source": "Austin Animal Center Intakes dataset, field Animal ID, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "animal_type": {
+        "availability": "Recorded on the intake row in the current historical extract; historical operational availability is assumed.",
+        "source": "Austin Animal Center Intakes dataset, field Animal Type, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "breed_group": {
+        "availability": "Derived from free-text Breed in the current historical extract; historical operational availability is assumed. Grouping is analyst-defined.",
+        "source": "Austin Animal Center Intakes dataset, field Breed, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "color_group": {
+        "availability": "Derived from free-text Color in the current historical extract; historical operational availability is assumed. Grouping is analyst-defined.",
+        "source": "Austin Animal Center Intakes dataset, field Color, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "has_name": {
+        "availability": "Derived from whether Name is populated in the current historical extract; historical operational availability is assumed.",
+        "source": "Austin Animal Center Intakes dataset, field Name, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "intake_condition": {
+        "availability": "Recorded on the intake row in the current historical extract; historical operational availability is assumed. Unrecognized values are grouped as Other.",
+        "source": "Austin Animal Center Intakes dataset, field Intake Condition, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "intake_datetime": {
+        "availability": "Present as the intake DateTime field in the current historical extract; historical operational availability is assumed.",
+        "source": "Austin Animal Center Intakes dataset, field DateTime, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "intake_day_of_week": {
+        "availability": "Derived from the intake DateTime in the current historical extract; historical operational availability is assumed.",
+        "source": "Austin Animal Center Intakes dataset, field DateTime, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "intake_hour": {
+        "availability": "Derived from the intake DateTime in the current historical extract; historical operational availability is assumed.",
+        "source": "Austin Animal Center Intakes dataset, field DateTime, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "intake_month": {
+        "availability": "Derived from the intake DateTime in the current historical extract; historical operational availability is assumed.",
+        "source": "Austin Animal Center Intakes dataset, field DateTime, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "intake_type": {
+        "availability": "Recorded on the intake row in the current historical extract; historical operational availability is assumed. Unrecognized values are grouped as Other.",
+        "source": "Austin Animal Center Intakes dataset, field Intake Type, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      },
+      "sex_upon_intake": {
+        "availability": "Recorded on the intake row in the current historical extract; historical operational availability is assumed.",
+        "source": "Austin Animal Center Intakes dataset, field Sex upon Intake, https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-/wter-evkm/about_data",
+        "status": "assumed"
+      }
+    },
+    "limitations": [
+      "Single municipal shelter in Austin, Texas; not nationally representative and not a random sample of U.S. shelter animals.",
+      "Archived historical extract covering 2013-10-01 to 2025-05-05 and marked Historical (Not Updated); this is a retrospective snapshot, not proof that the same fields were available operationally at each historical intake.",
+      "No full-row availability ledger or operational publication schedule was supplied; feature availability at each historical intake is assumed and training_label_timing is unverified.",
+      "Outcome records depend on shelter data entry; animals still in care at the cutoff or with missing outcome records can be misclassified as negatives.",
+      "The first-intake restriction discards repeat intakes, and returned animals may differ systematically from first-time intakes.",
+      "Breed, color, and age are free text; age parsing and breed/color grouping introduce analyst judgment.",
+      "Adoption is one of several live outcomes; transfer to rescue and return to owner are treated as negatives, which may conflate adoption demand with shelter placement policy.",
+      "Outcome types outside the publisher-evidenced set cause a build failure rather than being labeled negative.",
+      "Unrecognized intake_type and intake_condition values are grouped as Other and counted; this is an analyst grouping, not a publisher category.",
+      "The 2025-05-05 extract cutoff is treated as inclusive through the end of that day so eligible 2025-02-04 intakes have a complete 90-day window."
+    ],
+    "selection": {
+      "evidence": "Eligibility uses only the intake record: first animal_id, animal_type Dog or Cat, and intake_datetime in the frozen window. Labels use the earliest outcome on or after intake within 90 days; no outcome field is used for row selection.",
+      "kind": "prediction_time",
+      "outcome_conditioning": "none"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "Historical extract covering 2013-10-01 through 2025-05-05 and marked Historical (Not Updated); no publication-date ledger.",
+      "kind": "current_snapshot"
+    }
+  },
+  "limitations": [
+    "Single municipal shelter in Austin, Texas; not nationally representative and not a random sample of U.S. shelter animals.",
+    "Archived historical extract covering 2013-10-01 to 2025-05-05 and marked Historical (Not Updated); this is a retrospective snapshot, not proof that the same fields were available operationally at each historical intake.",
+    "Outcome records depend on shelter data entry; animals still in care at the cutoff or with missing outcome records can be misclassified as negatives.",
+    "The first-intake restriction discards repeat intakes, and returned animals may differ systematically from first-time intakes.",
+    "Breed, color, and age are free text; age parsing and breed/color grouping introduce analyst judgment.",
+    "Adoption is one of several live outcomes; transfer to rescue and return to owner are treated as negatives, which may conflate adoption demand with shelter placement policy.",
+    "The City's public-domain statement is a municipal designation, not the federal 17 U.S.C. Section 105 basis; the City disclaims warranty and does not independently clear third-party rights.",
+    "No independent audit of field completeness or coding consistency is provided.",
+    "No full-row availability ledger or operational publication schedule was supplied; feature availability at each historical intake is assumed and training_label_timing is unverified.",
+    "Outcome types outside the publisher-evidenced set cause a build failure rather than being labeled negative.",
+    "Unrecognized intake_type and intake_condition values are grouped as Other and counted; this is an analyst grouping, not a publisher category.",
+    "The 2025-05-05 extract cutoff is treated as inclusive through the end of that day so eligible 2025-02-04 intakes have a complete 90-day window.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "qualification": {
+    "gate_version": "1.6.1",
+    "ok": true
+  }
+}
