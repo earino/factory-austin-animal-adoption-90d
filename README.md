@@ -15,6 +15,14 @@ configs:
     path: extract/private/holdout.csv
 ---
 
+<!-- dataset-factory:links -->
+**Dataset Factory · v-eb8c4a5d01416b7a**
+
+[Dataset website](https://earino.github.io/factory-austin-animal-adoption-90d/versions/v-eb8c4a5d01416b7a/) · [GitHub release](https://github.com/earino/factory-austin-animal-adoption-90d/releases/tag/v-eb8c4a5d01416b7a) · [Hugging Face](https://huggingface.co/datasets/earino/factory-austin-animal-adoption-90d/tree/v-eb8c4a5d01416b7a) · [Catalogue](https://earino.github.io/dataset-factory-site/)
+
+Artifact: e795a320c3755af07232a00a48ec11a4bf338fc3aa0fb97ba880720690296cf1
+<!-- /dataset-factory:links -->
+
 # Will an animal admitted to the Austin Animal Center be adopted within 90 days? Forward placement prediction from intake-time attributes
 
 At intake, will this dog or cat be adopted within 90 days rather than leave by transfer, return to owner, euthanasia, death, or another outcome?
